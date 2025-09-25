@@ -1,0 +1,45 @@
+#
+# PostgreSQL (данные и pgAdmin)
+#
+docker/postgres-data/
+docker/pgadmin-data/
+
+#
+# Gradle
+#
+build/
+.gradle/
+
+#
+# IntelliJ IDEA
+#
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf/
+.idea/httpRequests/
+.idea/dataSources/
+.idea/dataSources.local.xml
+
+#
+# OS (macOS, Windows)
+#
+.DS_Store
+Thumbs.db
+
+#
+# Logs
+#
+*.log
+hs_err_pid*
+replay_pid*
+
+#
+# Other
+#
+out/
